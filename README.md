@@ -15,8 +15,8 @@ A comprehensive Python web scraper for extracting product information, ratings, 
 
 1. Clone the repository:
 ```bash
-git clone <repository-url>
-cd AMAZON
+git clone git@github.com:YueWangPHY/beebeebee.git
+cd beebeebee
 ```
 
 2. Create a virtual environment:
